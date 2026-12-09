@@ -138,7 +138,7 @@ assets/          # 截图与窗口最大化 helper（maximize-window.ps1）
 
 MIT，见 [LICENSE](LICENSE)。
 
-本插件是 [Tommy00748/dsh-theme-cyberpunk2077](https://github.com/Tommy00748/dsh-theme-cyberpunk2077) 的衍生版本：原作的配色、字体、扫描线、Kiroshi、HUD 与音效保留，新增了设置控制台、局部缩放、读数牌、消息贴底与 Windows 系统集成；0.2.1 移除了原作的 `relic` / `johnny` 输入彩蛋（与消息冲突，且依赖输入框文本判断，容易误触）。**本 macOS 定制版重新实现了 `relic` 与 `johnny` 两个彩蛋**，改为读取 Lexical 编辑器的真实草稿并只接受“整段就是触发词”的情况，可在「声音 → 醒来彩蛋 / 强尼彩蛋」分别关闭。按 MIT 要求，原作者的版权声明保留在 `LICENSE` 里。
+本插件是 [Tommy00748/dsh-theme-cyberpunk2077](https://github.com/Tommy00748/dsh-theme-cyberpunk2077) 的衍生版本：原作的配色、字体、扫描线、Kiroshi、HUD 与音效保留，新增了设置控制台、局部缩放、读数牌、消息贴底与 Windows 系统集成；0.2.1 移除了原作的 `relic` / `johnny` 输入彩蛋（与消息冲突，且依赖输入框文本判断，容易误触）。**本 macOS 定制版重新实现了 `relic` 与 `johnny` 两个彩蛋**，改为读取 Lexical 编辑器的真实草稿并只接受“整段就是触发词”的情况，可在「声音 → 醒来彩蛋 / 强尼彩蛋」分别关闭；另有「彩蛋需二次确认」开关（默认关闭），开启后触发词第一次按 Enter 只播彩蛋并扣下消息，再按一次才发送。按 MIT 要求，原作者的版权声明保留在 `LICENSE` 里。
 
 > ℹ️ 原仓库没有随代码附 `LICENSE` 文件，MIT 授权是通过 `package.json` 的 `license` 字段（以及已发布的 npm 包）声明的。`LICENSE` 里复述了标准的 MIT 全文，版权人写的是原作者 Tommy00748。
 
