@@ -1,6 +1,6 @@
 {
   "name": "dsh-cyberpunk-style",
-  "version": "0.2.1-macos.6",
+  "version": "0.2.1-macos.7",
   "description": "Cyberpunk 2077 / Night City theme for the DeepSeek Harness Web UI — NC yellow × neon cyan identity, CRT scanlines, Kiroshi hover lock-on, combat-state HUD, synthesized typewriter and message SFX, boot glitch, Relic interference, local zoom for every panel, and a full in-app settings console.",
   "type": "module",
   "main": "lib/index.js",
